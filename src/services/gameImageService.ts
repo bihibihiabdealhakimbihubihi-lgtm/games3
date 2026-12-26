@@ -38,8 +38,8 @@ export const VERIFIED_GAME_COVERS: Record<string, GameImageSources> = {
       ...steamCovers('2698940').fallbacks
     ]
   },
-  'etiket-pro': {
-    primary: 'https://i.postimg.cc/Tw1GQ2yS/etiket-Pro.jpg',
+  'Light Wars AR MOD': {
+    primary: 'https://i.postimg.cc/1tNPJRcM/123456790.png',
     fallbacks: []
   },
   'snowrunner': {

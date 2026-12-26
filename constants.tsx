@@ -89,10 +89,10 @@ export const GAMES_DATA: Game[] = [
     "description": "Conquer extreme wilderness environments behind the wheel of powerful heavy-duty terrain trucks."
   },
   {
-    "id": "avatar-from-the-ashes",
-    "title": "Avatar: From the Ashes",
-    "imageUrl": "https://i.postimg.cc/T2S27bJ4/hb-avatar-frontiersofpandora-fromtheashes-mobile-banner-9f40cffb.jpg",
-    "size": "3.5 GB",
+    "id": "Light-Wars-AR-MOD",
+    "title": "Light Wars AR MOD",
+    "imageUrl": "https://i.postimg.cc/1tNPJRcM/123456790.png",
+    "size": "2.5 GB",
     "rating": 4.9,
     "devices": [
       "android",
